@@ -53,11 +53,11 @@
     {
       "folder": "OStore",
       "name": "OStore",
-      "version": "1.2.9",
+      "version": "1.3.0",
       "category": "utilities",
       "description": "Orange app store for kaios 3.1",
-      "package_url": "https://github.com/Garbagebuild/JScalated-Store/releases/download/jscalated-apps-1/OStore-1.2.9.zip",
-      "sha256": "a72ee51799e6b220beefd4a3ca073409a92b60285788c2e42b120d97a8073d75"
+      "package_url": "https://github.com/Garbagebuild/JScalated-Store/releases/download/jscalated-apps-1/OStore-1.3.0-repaired.zip",
+      "sha256": "cd79da96e6f2928ad7213d27761b781f49d8b4aa9a5f04f25f1d2d40d8a46863"
     },
     {
       "folder": "Luanti",
