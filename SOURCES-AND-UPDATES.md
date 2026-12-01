@@ -74,7 +74,7 @@ individual app compatibility require device testing.
 
 ## OStore handoff
 
-The catalogue now lists OStore 1.2.9 in place of the older JScalated Store app.
+The catalogue now lists OStore 1.3.0 in place of the older JScalated Store app.
 The [GitHub Pages installer](https://garbagebuild.github.io/JScalated-Store/)
 stages the OStore AppsManager helper directly on the phone.
 Its update source is
